@@ -1,0 +1,173 @@
+Название машины
+Car name
+
+Год
+Year in which the car was made
+
+Ссылка
+Url to the original sale
+
+Дата размещения объявления
+Date when the sale proposition was published
+
+Цена
+Price of sale
+
+Кол-во просмотров
+Amount of view of the sale (when it was active)
+
+Скрыто
+Boolean value if the sale was closed due to the exceeding of time limitations (all sales are available <= 30 days)
+
+Объем двигателя
+Engine volume
+
+Тип двигателя
+Engine type
+
+Мощность
+Engine power
+
+Коробка передач
+Transmission box type
+
+Привод
+Type of drive
+
+Пробег
+Car mileage
+
+Руль
+Which side of the steering wheel
+
+Поколение
+Generation number
+
+Рестайлинг
+Restyling number
+
+Цвет
+Color
+
+Комплектация
+Vehicle configuration. If several configurations are "similar" to provided data, all of them are added. Symbol "//" separates each of them
+
+Владелец
+Owner type
+
+Особые отметки
+Special marks made by the car seller
+
+Тип кузова
+Car body type. Symbol "//" separates all types that this car may have if configuration is not unambiguous
+
+VIN
+Vehicle identification number (first letters and digits)
+
+Проверено
+Has the car's condition been checked for compliance before sale?
+
+Номер кузова
+Body number (???)
+
+Метка
+Car's label that captures its brand
+
+Город
+City of the sale
+
+Регион
+Region of the sale
+
+Макро-регион
+"Macro-region" stamp of the sale
+
+Рефрижератор
+Is there a refrigerator
+
+Спальник
+Is there a sleeping bag
+
+Объем кузова
+Body's volume
+
+Категория ТС
+Car category in terms of the required driving category
+
+Тип техники
+Vehicle type
+
+Колёсная формула
+Wheel formula of the car
+
+Количество осей
+Number of axes
+
+Масса
+Car weight
+
+Количество мест
+Number of passenger seats
+
+Грузоподъемность
+Car load capacity
+
+Длина кузова
+Body length
+
+Топливо
+Fuel type (== Engine type)
+
+Тип кабины
+Cabin type
+
+Ходовая часть
+Undercarriage
+
+Рабочая ширина
+Car's width (???)
+
+Моточасы
+One "moto-hour" is a unit of measurement that represents the amount of time that an engine is operating. So "moto-hours" is a total amount of those for a certain car
+
+Оборудование
+(???)
+
+Владельцы
+The number of former owners of the car
+
+Высота седла
+(???)
+
+Бренд ХОУ
+(???)
+
+Объем ковша
+(???)
+
+Длина стрелы
+(???)
+
+Грузоподъемность стрелы
+(???)
+
+Высота вышки
+(???)
+
+Состояние
+(???)
+
+Страна производства
+The country where the vehicle was made
+
+Высота подъема
+(???)
+
+Ошибка_ст
+This column depicts column indicies (== indicies from df.columns) where there is a "mistake" in the original deal information. A "mistake" in certain column is considered to be done if info in " the nearest" car model's configuration differs from observed. Value -1 in this column means that there is no such model in dataset of configurations
+
+Ошибка_знач
+This column depicts mistaken values from the previous column. This data contains already "fixed" information of every deals
+
+Пропуски в данных
+This column depicts column indicies (== indicies from df.columns) where there is no data in the original deal information. For filling NaNs we find the "nearest" car model's configurations and use their the most frequent (categorical) or mean (continuous) value

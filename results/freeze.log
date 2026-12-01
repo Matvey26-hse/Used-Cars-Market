@@ -1,0 +1,24 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796142426.767567   11855 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796142427.582713   11855 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+single MAPE [17.35, 18.06, 19.19, 17.73, 17.66] ensemble {'MAPE': 17.699919768471446, 'medAPE': 11.68773669761793, 'MAE_k': 67.94858202707866, 'R2': 0.9402667833633731}
+{'X1 Год выпуска': 76.5, 'X2 Год объявления': 18.17, 'X5 Мощность, л.с.': 1.87, 'X3 Пробег, тыс. км': 1.84, 'X9 Кузов универсал': 1.51, 'X8 Правый руль': 0.57, 'X12 Регион Сибирь': 0.57, 'X6 Автоматическая КПП': 0.43, 'X7 Полный привод': 0.15, 'X11 Продавец фирма': 0.1, 'X4 Объём двигателя, л': 0.09, 'X14 Регион Урал': 0.05, 'X10 Кузов хэтчбек': 0.04, 'X13 Регион Дальний Восток': -0.07}
+             Старый (до 2000 г.) Средний (2001-2012) Новый (2013 и позже)
+subset                      test                test                 test
+price_k                    250.0               505.0               1260.0
+year_made                   2000                2006                 2014
+year_listed                 2022                2021                 2022
+mileage_k                  286.0             209.329                 45.0
+volume                       1.5                 1.6                  1.6
+power                      100.0               110.0                122.0
+auto                           1                   1                    1
+awd                            0                   0                    0
+rhd                            1                   0                    0
+wagon                          0                   0                    0
+hatch                          0                   0                    0
+firm                           0                   0                    0
+reg_siberia                    1                   1                    0
+reg_far_east                   0                   0                    0
+reg_ural                       0                   0                    0
+done

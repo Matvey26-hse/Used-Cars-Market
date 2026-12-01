@@ -1,0 +1,4 @@
+,subset,price_k,year_made,year_listed,mileage_k,volume,power,auto,awd,rhd,wagon,hatch,firm,reg_siberia,reg_far_east,reg_ural
+Старый (до 2000 г.),test,250.0,2000,2022,286.0,1.5,100.0,1,0,1,0,0,0,1,0,0
+Средний (2001-2012),test,505.0,2006,2021,209.329,1.6,110.0,1,0,0,0,0,0,1,0,0
+Новый (2013 и позже),test,1260.0,2014,2022,45.0,1.6,122.0,1,0,0,0,0,0,0,0,0

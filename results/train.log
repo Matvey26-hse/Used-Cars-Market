@@ -1,0 +1,15 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796141886.892847   12587 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796141887.791895   12587 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+MLP 14-1-1             test MAPE 23.87%  val MAPE 22.96%  R2 0.921  params 17
+MLP 14-4-1             test MAPE 18.19%  val MAPE 17.43%  R2 0.935  params 65
+MLP 14-8-1             test MAPE 17.70%  val MAPE 16.97%  R2 0.938  params 129
+MLP 14-16-1            test MAPE 18.20%  val MAPE 17.44%  R2 0.934  params 257
+MLP 14-32-1            test MAPE 17.86%  val MAPE 17.04%  R2 0.936  params 513
+MLP 14-16-8-1          test MAPE 19.54%  val MAPE 18.83%  R2 0.933  params 385
+MLP 14-32-16-1         test MAPE 18.92%  val MAPE 18.28%  R2 0.934  params 1025
+MLP 14-16-1 (ReLU)     test MAPE 18.04%  val MAPE 17.41%  R2 0.926  params 257
+RBF 14-30-1            test MAPE 42.02%  val MAPE 41.18%  R2 0.585  params 31
+RBF 14-100-1           test MAPE 32.32%  val MAPE 32.79%  R2 0.781  params 101
+LinReg test {'MAPE': 41.74063006256852, 'medAPE': 18.729205691271112, 'MAE_k': 120.03917866080849, 'R2': 0.8045276658907587}
